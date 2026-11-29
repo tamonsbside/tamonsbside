@@ -153,12 +153,12 @@ i dont have much of a dni, though i just wish for you to iw(e)c when interacting
 @mgcoiin  + @tamonsbside = ♡   <br>
   <br>
   
-thank yew owo   <br>
+thank yew <3   <br>
 <a href="https://rentry.co/pxg">
    </p>
 
 
-　[title-town](https://github.com/title-town)　[pt-walk-of-fame](https://github.com/pt-walk-of-fame)　[PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall)　[pt-friendships](https://github.com/pt-friendships)　[animal-town](https://github.com/animal-town)　[pt-ship-nominations](https://github.com/pt-ship-nominations)　[marvelous-pt](https://github.com/marvelous-pt)
+　[title-town](https://github.com/title-town)　[pt-walk-of-fame](https://github.com/pt-walk-of-fame)　[PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall)　[pt-friendships](https://github.com/pt-friendships)　[animal-town](https://github.com/animal-town)　[pt-ship-nominations](https://github.com/pt-ship-nominations)　[marvelous-pt](https://github.com/marvelous-pt)　[juminotown](https://github.com/juminotown)
 
 
 </p>　　 　
