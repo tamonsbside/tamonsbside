@@ -139,6 +139,9 @@ i dont have much of a dni, though i just wish for you to iw(e)c when interacting
   though i would also like to note for voidsharing yumeshippers to limit interactions with me. i knwo im nonsharing myself but im not as pressed as u guys. u guys are weird or creepy
   <br>
   <br>
+ex friends iwec/dni ;-;
+  <br>
+  <br>
   thats really it bruh. ok well pedophiles zoophiles etc etc u get my point dni
 
   <br>
