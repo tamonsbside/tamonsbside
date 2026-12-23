@@ -110,7 +110,7 @@ dork trio <3 [ cat & dime hai ]          <br>
    </p>
 
 
-　[*𝓇entry*](https://rentry.co/ALOClEL)　　 　　　 　　 　　　 　　　 　　　 　　　 　　　 　[*𝓅ronounsp*](https://en.pronouns.page/@1985)  
+　[*𝓇entry*](https://rentry.co/SPlDERMAN)　　 　　　 　　 　　　 　　　 　　　 　　　 　　　 　[*𝓅ronounsp*](https://en.pronouns.page/@1985)  
 
 </p>　　 　
 
